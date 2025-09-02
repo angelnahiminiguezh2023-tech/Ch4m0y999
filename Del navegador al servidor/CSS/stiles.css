@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+}
+*{
+    background-color: firebrick;
+
+    & *{
+        background: none;
+        margin: 0;
+        border: 0;
+    }
+}
+
+.sect-2{
+    width: 500px;
+    height: fit-content ;
+    background: salmon;
+    border: 10px solid #b95013;
+    border-radius: 25px;
+    padding: 1rem;
+    margin: 1rem 0 0 10%;
+}
+
+form {
+    display: flex ;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
